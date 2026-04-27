@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b0f15;
+  --panel: rgba(17, 24, 39, 0.6);
+  --text: #e5e7eb;
+  --muted: rgba(229, 231, 235, 0.72);
+  --accent: #f97316;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(1200px 800px at 20% -20%, rgba(249, 115, 22, 0.18), transparent 60%),
+    radial-gradient(900px 600px at 80% 0%, rgba(99, 102, 241, 0.14), transparent 55%),
+    linear-gradient(180deg, #06070a 0%, #0b0f15 45%, #06070a 100%);
+  color: var(--text);
+}
+
+::selection {
+  background: rgba(249, 115, 22, 0.25);
+}
+
+.container-max {
+  @apply mx-auto w-full max-w-6xl px-5;
+}
+
+.section {
+  @apply py-16 sm:py-20;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(17, 24, 39, 0.72), rgba(17, 24, 39, 0.36));
+  border: 1px solid rgba(249, 115, 22, 0.18);
+  border-radius: 18px;
+}
